@@ -1,6 +1,6 @@
 # <samp>**> Hi there 👋, I'm Angelo 🇵🇭** </samp>
 
-**Product-minded Software Engineer** • SaaS Development • Real-Time & Event-Driven Systems  
+**Product-minded Software Engineer** • SaaS Development • Real-Time & Event-Driven Architecture  
 *Occasional debugger of production fires 🔥*
 
 **I NEED A FKN JOB**
@@ -13,7 +13,7 @@
 
 ## 🧠 What I do
 
-I build backend systems that power SaaS products — especially features that need to stay reliable under real-world usage.
+I build SaaS products — especially features that need to stay reliable under real-world usage.
 
 My focus is on:
 - 🚀 SaaS platform development (APIs, multi-tenant databases, integrations)
